@@ -6,7 +6,7 @@ A full-stack PHP user authentication system.
 [Download Report](nexus_auth_report.docx)
 
 ## Video Demonstration
-[Watch on YouTube](https://youtube.com/your-link-here)
+[Watch Video](https://drive.google.com/file/d/1qhBpj5ugk5UyQaAKpSYswpwBmxDr9QUY/view?usp=sharing)
 
 ## Setup Instructions
 See the project report for full setup details.
