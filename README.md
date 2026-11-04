@@ -10,3 +10,6 @@ A full-stack PHP user authentication system.
 
 ## Setup Instructions
 See the project report for full setup details.
+
+## Notes
+This project was developed with the assistance of an AI tool (Claude by Anthropic) for code and documentation.
