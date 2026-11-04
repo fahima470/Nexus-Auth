@@ -2,8 +2,8 @@
 
 **Course:** Web Technologies  
 **Project:** Build a Responsive Web Application with User Authentication and Profile Management  
-**Student:** [Your Name]  
-**Submission Date:** [Date]
+**Student:** Fahima Akter
+
 
 ---
 
